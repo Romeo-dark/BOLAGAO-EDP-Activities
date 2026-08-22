@@ -1,2 +1,2 @@
-# Calculator
-A simple calculator for our event driven programming subject
+# EDP ACTIVITIES
+Activity 1: Simple Calculator
